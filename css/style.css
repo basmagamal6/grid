@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "Arvo", serif;;
+}
+.parent{
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas: 
+    'cld2 cld2'
+    'cld1 cld1'
+    'cld3 cld6'
+    'cld4 cld4'
+    'cld8 cld5'
+    'cld7 cld5'
+    'cld9 cld9'
+    'cld10 cld10';
+}
+.my-font{
+    font-family: "Montserrat", sans-serif;
+}
+.p-font{
+    font-size: 0.2rem;
+}
+.child1{
+    grid-area: cld1;
+}
+.child2{
+    grid-area: cld2;
+    background-color: blue;
+}
+.child3{
+    grid-area: cld3;
+}
+.child4{
+    grid-area: cld4;
+}
+.child5{
+    grid-area: cld5;
+}
+.child6{
+    grid-area: cld6;
+}
+.child7{
+    grid-area: cld7;
+}
+.child8{
+    grid-area: cld8;
+}
+.child9{
+    grid-area: cld9;
+}
+.child10{
+    grid-area: cld10;
+}
+.centerx{
+    transform: translatex(5%);
+}
+.orange-bg{
+    background-color: #F05638;
+}
+.cld3-link{
+    color: #FFC80A;
+}
+.img-position{
+    position: absolute;
+    bottom: 0;
+    left: -37%;
+}
+.height-line{
+    line-height: 30px;
+}
+.purple-bg{
+    background-color: #8F76BC;
+}
+.cld5-span-style{
+    background-color: #8B72B6;
+    padding: 5px 10px;
+    border-radius: 20%;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.6rem;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 3px;
+    position: absolute;
+    left: 35%;
+    top: 10%;
+    z-index: 5;
+}
+.dark-purple{
+    background-color: #8166B0;
+    width: 120%;
+    border-radius: 50%;
+    transform: translate(-10%);
+}
+.meet-span-pos{
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 3px;
+    position: absolute;
+    left: 45%;
+    bottom: 15%;
+    z-index: 3;
+}
+.bg-img{
+    background-image: url(../images/ux.png);
+    background-position: bottom;
+    background-size:75%;
+    background-repeat: no-repeat;
+    background-color: #93B6B7;
+}
+.btn-style{
+    border-color: transparent;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.cld7-span-style{
+    background-color: #FA684F;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.5rem;
+    font-weight: bold;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 3px;
+    letter-spacing: 2px;
+    position: absolute;
+    left: -2%;
+    top: -80%;
+}
+.cld7-img-pos{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.cld7-img-pos img{
+    width: 80%;
+}
+.cld8-bg{
+    background-color: #38D5F4;
+}
+.cld8-bg-dark{
+    background-color: #35CFED;
+    width: 90%;
+    height: 120%;
+    border-radius: 50%;
+    position: absolute;
+    top: -10%;
+    left: 10%;
+}
+.cld9-span-style{
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    font-size: 0.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #7BC424;
+}

@@ -1,0 +1,18 @@
+@media screen and (min-width: 576px) {}
+
+@media screen and (min-width: 768px) {}
+
+@media screen and (min-width: 992px) {
+    .parent {
+        grid-template-areas:
+            'cld1 cld1 cld2 cld2'
+            'cld3 cld4 cld4 cld5'
+            'cld6 cld7 cld7 cld5'
+            'cld8 cld9 cld10 cld10'
+        ;
+    }
+}
+
+@media screen and (min-width: 1200px) {}
+
+@media screen and (min-width: 1300px) {}
